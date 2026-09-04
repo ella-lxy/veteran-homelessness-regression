@@ -1,0 +1,23 @@
+Variable                           Mean          SD          N
+-------------------------------------------------------
+Homeless Rate (Vet)                    31.0849     42.8165  3190
+Homeless Rate (Nonvet)                 26.8968     27.8437  3190
+Ownership Units                         0.3409      0.0755  3501
+Rental Units                            0.2238      0.0717  3501
+Homeowner Vacancy Rate                  0.0151      0.0107  3501
+Rental Vacancy Rate                     0.0595      0.0327  3501
+Homeowner Burden Rate (Vet)             0.1237      0.0673  3501
+Rental Burden Rate (Vet)                0.4171      0.1328  3501
+Homeowner Burden Rate (Nonvet)          0.1218      0.0603  3501
+Rental Burden Rate (Nonvet)             0.4562      0.0694  3501
+Median Rent                          1043.1840    366.0706  3501
+Income (Vet)                        43783.1098  11407.2145  3501
+Income (Nonvet)                     31628.1792   8842.9244  3501
+Unemployment (Vet)                      0.0212      0.0151  3501
+Unemployment (Nonvet)                   0.0397      0.0173  3501
+Poverty (Vet)                           0.0691      0.0277  3501
+Poverty (Nonvet)                        0.1247      0.0402  3501
+Black (Vet)                             0.1058      0.1304  3501
+Black (Nonvet)                          0.1036      0.1270  3501
+Welfare (Vet)                           0.0298      0.0580  3498
+Welfare (Nonvet)                        0.0421      0.0271  3501

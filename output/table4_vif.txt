@@ -1,0 +1,101 @@
+============================================================
+  VIF: Vet Model 1: Housing Units
+============================================================
+  Variable                            VIF
+  ---------------------------- ----------
+  own_hpc                            2.54
+  rent_hpc                           2.34
+  median_rent_coc                    1.99
+  vet_income                         2.46
+  vet_ue_rate                        1.41
+  vet_pov_rate                       1.40
+  vet_black_rate                     1.17
+  wel_poor_vet                       1.01
+  disb_vet                           1.31
+  Mean VIF                           1.74
+  N=3187
+
+============================================================
+  VIF: Vet Model 2: Housing Burden
+============================================================
+  Variable                            VIF
+  ---------------------------- ----------
+  ownbdnrt_vet                       1.25
+  rntbdnrt_vet                       1.14
+  median_rent_coc                    2.64
+  vet_income                         2.62
+  vet_ue_rate                        1.17
+  vet_pov_rate                       1.38
+  vet_black_rate                     1.17
+  wel_poor_vet                       1.02
+  disb_vet                           1.24
+  Mean VIF                           1.51
+  N=3187
+
+============================================================
+  VIF: Vet Model 3: Lagged Vacancy Rates
+============================================================
+  Variable                            VIF
+  ---------------------------- ----------
+  L_own_vacancy_rate_coc             1.44
+  L_rent_vacancy_rate_coc            1.28
+  median_rent_coc                    1.99
+  vet_income                         2.40
+  vet_ue_rate                        1.16
+  vet_pov_rate                       1.37
+  vet_black_rate                     1.22
+  wel_poor_vet                       1.01
+  disb_vet                           1.23
+  Mean VIF                           1.46
+  N=3005
+
+============================================================
+  VIF: Nonvet Model 1: Housing Units
+============================================================
+  Variable                            VIF
+  ---------------------------- ----------
+  own_hpc                            3.00
+  rent_hpc                           2.43
+  median_rent_coc                    2.64
+  nonvet_income                      4.21
+  nonvet_ue_rate                     2.60
+  nonvet_pov_rate                    2.29
+  nonvet_black_rate                  1.24
+  wel_poor_nonvet                    1.17
+  disb_nonvet                        1.76
+  Mean VIF                           2.37
+  N=3190
+
+============================================================
+  VIF: Nonvet Model 2: Housing Burden
+============================================================
+  Variable                            VIF
+  ---------------------------- ----------
+  ownbdnrt_nonvet                    1.76
+  rntbdnrt_nonvet                    1.55
+  median_rent_coc                    4.00
+  nonvet_income                      4.87
+  nonvet_ue_rate                     1.99
+  nonvet_pov_rate                    2.35
+  nonvet_black_rate                  1.22
+  wel_poor_nonvet                    1.16
+  disb_nonvet                        1.61
+  Mean VIF                           2.28
+  N=3190
+
+============================================================
+  VIF: Nonvet Model 3: Lagged Vacancy Rates
+============================================================
+  Variable                            VIF
+  ---------------------------- ----------
+  L_own_vacancy_rate_coc             1.49
+  L_rent_vacancy_rate_coc            1.31
+  median_rent_coc                    2.61
+  nonvet_income                      4.00
+  nonvet_ue_rate                     1.78
+  nonvet_pov_rate                    2.27
+  nonvet_black_rate                  1.26
+  wel_poor_nonvet                    1.16
+  disb_nonvet                        1.57
+  Mean VIF                           1.94
+  N=3008
