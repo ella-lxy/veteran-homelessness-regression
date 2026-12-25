@@ -5,8 +5,8 @@
 Robustness outputs (Tables 3 and 4):
 
   ../output/table3_state_clustered.txt
-      The six main panel models re-run with state-level clustered
-      standard errors (same engine as 03_merge_and_regress.py).
+      The six main panel models re-run with standard errors clustered by
+      state and year (two-way clustering; same engine as 03_merge_and_regress.py).
 
   ../output/table4_vif.txt
       Variance inflation factors per model.  For each model, on that
@@ -64,11 +64,11 @@ def main():
     df['coc_number'] = df['coc_number'].astype(str).str.strip()
     print(f"Merged panel: {df.shape}")
 
-    # ---- TABLE 3: state-clustered robustness ----
+    # ---- TABLE 3: state- and year-clustered robustness ----
     lines = []
     for y, x, label in SPECS:
-        res = panel_fe_clustered(df, y, x, "coc_number", cluster_col="state")
-        block = format_results(res, f"STATE-CLUSTERED: {label}")
+        res = panel_fe_clustered(df, y, x, "coc_number", cluster_col="state", cluster_col2="year")
+        block = format_results(res, f"STATE AND YEAR CLUSTERED: {label}")
         print(block)
         lines.append(block)
 

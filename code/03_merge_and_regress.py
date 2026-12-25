@@ -139,8 +139,8 @@ def main():
 
     lines = []
     for y, x, label in specs:
-        res = panel_fe_clustered(df, y, x, "coc_number")
-        block = format_results(res, label)
+        res = panel_fe_clustered(df, y, x, "coc_number", cluster_col="coc_number", cluster_col2="year")
+        block = format_results(res, f"{label} [SEs clustered by CoC and year]")
         print(block)
         lines.append(block)
 
